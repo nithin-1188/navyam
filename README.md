@@ -28,4 +28,5 @@ npm run dev
 - `Vega/` - Assets for Vega Charge sustainable villa compound
 - `GreenTerraces/` - Assets for Green Terraces luxury residence interiors
 - `ThrdspaceStudio/` - Assets for Prsnt Stuatn creative pavilion
+- `BSquare Avenue/` - Assets for B Square Avenue residential interior design project
 - `studio-hero.jpg` - High-res studio atelier banner

@@ -123,6 +123,33 @@ function initApp() {
         'ThrdspaceStudio/View 20.jpeg'
       ],
       description: 'An immersive olfactory space designed to explore the sensory world of fragrance through a rich, atmospheric interior.The design uses deep earthy tones, textured materials, curated display niches, and sculptural elements to create a warm and intimate experience.Thoughtfully layered lighting and spatial detailing enhance the sense of discovery, making the space feel both luxurious and experiential.'
+    },
+    {
+      id: 'b-square',
+      title: 'B Square Avenue',
+      category: 'residential',
+      categoryLabel: 'Interior Design',
+      area: '1295 Sq.Ft',
+      client: 'Vasu',
+      location: 'Manchirevula, Hyderabad',
+      leadImage: 'BSquare Avenue/View 04.png',
+      galleryImages: [
+        'BSquare Avenue/View 02.png',
+        'BSquare Avenue/View 04.png',
+        'BSquare Avenue/View 08.png',
+        'BSquare Avenue/View 09.png',
+        'BSquare Avenue/View 10.png',
+        'BSquare Avenue/View 15.png',
+        'BSquare Avenue/View 17.png',
+        'BSquare Avenue/View 20.png',
+        'BSquare Avenue/View 21.png',
+        'BSquare Avenue/View 22.png',
+        'BSquare Avenue/View 23.png',
+        'BSquare Avenue/View 25.png',
+        'BSquare Avenue/View 27.png',
+        'BSquare Avenue/View 28.png'
+      ],
+      description: 'Conceived for B Square Avenue in Manchirevula, Hyderabad, this 1295 Sq.Ft residential interior project weaves warm timber accents, soft neutral palettes, and bespoke millwork into a calm, cohesive living environment. From the slatted entrance and curved wood-framed living zone to the tailored bedrooms and clean-lined kitchen, every space balances functional clarity with understated tactile warmth.'
     }
   ];
 
@@ -383,7 +410,8 @@ function initApp() {
         (clean === 'thrdspac' && (p.id === 'prsnt-stuatn' || p.id === 'thrdspace-studio')) ||
         (clean === 'thrdspace-studio' && (p.id === 'prsnt-stuatn' || p.id === 'thrdspace-studio')) ||
         (clean === 'prsnt-stuatn' && (p.id === 'prsnt-stuatn' || p.id === 'thrdspace-studio')) ||
-        (clean === 'vega' && p.id === 'residential-green-building');
+        (clean === 'vega' && p.id === 'residential-green-building') ||
+        ((clean === 'bsquare' || clean === 'b-square-avenue') && p.id === 'b-square');
     });
     if (index === -1) return;
 
